@@ -1,2 +1,2 @@
 # python-dsa
-Basic to intermidiate
+Basic to intermediate
